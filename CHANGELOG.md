@@ -1,5 +1,15 @@
 # Release notes
 
+## Launcher 1.0.11 and Client 1.0.61 — 9 December 2026
+
+- Fixes repeated repair warnings caused by Java's temporary native-library marker files.
+- Manual client update checks refresh the release feed and report a failed check instead of claiming everything is current.
+- Client feed publication rejects duplicate Minecraft targets.
+- The Christmas Advent Calendar follows the selected menu style and light/dark/system appearance. Unopened gifts have coloured presents; opened gifts show their cosmetic thumbnails.
+- Improved badge/aura artwork and cosmetic preview framing. Gifts remain permanent, including the automatic 1–8 December catch-up gifts.
+
+Windows: install **Karvo-LaunchPad-Setup-1.0.11.exe**. Client **1.0.61** is installed through LaunchPad for Fabric 26.2/1.21.1 and Forge 1.12.2/1.8.9. Existing accounts and game data are preserved. Close a running Minecraft installation before updating its client.
+
 ## 1.0.10 — 25 November 2026
 
 Karvo LaunchPad 1.0.10 fixes false mod-conflict errors after upgrading from the previous launcher.

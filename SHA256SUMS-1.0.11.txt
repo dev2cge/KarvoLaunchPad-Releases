@@ -1,0 +1,2 @@
+30735e0d56011dd07bf6c64cbb56964f471ee3bef498126c98fc355fe1fc28c7  Karvo-LaunchPad-Setup-1.0.11.exe
+fd93e2e49b97519617b2aee0c927dd2f2d5a94ca5c962788b7e50bae0e9f5b2e  Karvo-LaunchPad-1.0.11-windows-x64.exe
